@@ -1,0 +1,8 @@
+.workbuddy/
+__pycache__/
+*.pyc
+token.txt
+zeekr-token.txt
+*.bak-*
+last_run.out
+run.log
